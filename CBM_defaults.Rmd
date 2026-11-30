@@ -2,8 +2,10 @@
 title: "CBM_defaults"
 author: ""
 date: "May 1, 2026"
-output: pdf_document
-editor_options: 
+output:
+  html_document:
+    keep_md: yes
+editor_options:
   chunk_output_type: console
 ---
 ```{r setup-CBM_defaults, include = FALSE}
