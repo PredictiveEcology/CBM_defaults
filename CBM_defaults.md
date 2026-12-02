@@ -96,15 +96,48 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Outputs
 
-| Name              | Class      | Description                          |
-|-------------------|------------|--------------------------------------|
-| disturbanceMatrix | Data table | Default disturbance data             |
-| cTransfers        | Data table | Default disturbance data             |
-| spinupSQL         | Data table | Parameters for [CBM_core](https://github.com/PredictiveEcology/CBM_core.git) spinup event |
-| pooldef           | Character  | Vector of pools                      |
-| CBMspecies        | Data table | Default species data             |
-| cbmAdmin          | Data table | Ecozone and spatial unit information for provincial boundaries |	
-
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module output objects and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Description </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> cbm_defaults_db </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to CBM defaults SQLite database in the project outputs directory </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> cbm_exn_dir </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to CBM-EXN parameters directory in the project outputs directory </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> CBMspecies </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Species table with names and associated species id </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> disturbanceMatrix </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Disturbance table with disturbance names associated with disturbance_matrix_id, disturbance_type_id </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> cTransfers </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Carbon transfer values table with associated disturbance names and IDs </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> spinupSQL </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Table containing many necesary spinup parameters used in CBM_core </td>
+  </tr>
+</tbody>
+</table>
 
 ## Usage
 This module can run independently by running the global script below. Run independently, it provides transparent access to default parameters for all managed forests of Canada for [spadesCBM](https://github.com/PredictiveEcology/spadesCBM.git) simulations. 

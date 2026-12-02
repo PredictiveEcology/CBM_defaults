@@ -76,15 +76,16 @@ data.table::as.data.table(df_params)[, .(
 
 ## Outputs
 
-| Name              | Class      | Description                          |
-|-------------------|------------|--------------------------------------|
-| disturbanceMatrix | Data table | Default disturbance data             |
-| cTransfers        | Data table | Default disturbance data             |
-| spinupSQL         | Data table | Parameters for [CBM_core](https://github.com/PredictiveEcology/CBM_core.git) spinup event |
-| pooldef           | Character  | Vector of pools                      |
-| CBMspecies        | Data table | Default species data             |
-| cbmAdmin          | Data table | Ecozone and spatial unit information for provincial boundaries |	
-
+```{r outputs, echo = FALSE, eval = TRUE, message = FALSE, warning = FALSE}
+df_outputs <- SpaDES.core::moduleOutputs(moduleName, "..")
+data.table::as.data.table(df_outputs)[, .(
+  Name        = objectName,
+  Class       = sapply(strsplit(objectClass, "\\|"), knitr::combine_words, and = " or "),
+  Description = desc
+)] |>
+  knitr::kable(caption = "List of module output objects and their description.") |>
+  kableExtra::kable_styling(latex_options = "scale_down", full_width = TRUE)
+```
 
 ## Usage
 This module can run independently by running the global script below. Run independently, it provides transparent access to default parameters for all managed forests of Canada for [spadesCBM](https://github.com/PredictiveEcology/spadesCBM.git) simulations. 
