@@ -53,6 +53,36 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 </tbody>
 </table>
 
+### Parameters
+
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module parameters and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Default </th>
+   <th style="text-align:left;"> Range </th>
+   <th style="text-align:left;"> Description </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> cbm_defaults_db_version </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> 1.2.9300.391 </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;"> DBM defaults SQLite database version </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> .useCache </td>
+   <td style="text-align:left;"> logical </td>
+   <td style="text-align:left;"> FALSE </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;"> NA </td>
+  </tr>
+</tbody>
+</table>
 
 ## Module functioning
 
