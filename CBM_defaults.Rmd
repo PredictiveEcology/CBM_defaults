@@ -1,5 +1,6 @@
 ---
 title: "CBM_defaults"
+subtitle: "v.`r SpaDES.core::moduleMetadata(module = 'CBM_dataPrep', path = '..')$version`"
 author: ""
 date: "Last updated: `r Sys.Date()`"
 output:
