@@ -15,7 +15,7 @@ options(knitr.kable.NA = '')
 # CBM_defaults
 
 :::{.rmdimportant}
-This documentation isa  work in progress. Potential discrepancies and omissions may exist for the time being. If you find any regarding this module, contact us [here]("https://github.com/PredictiveEcology/CBM_defaults/issues").
+This documentation is a work in progress. Potential discrepancies and omissions may exist for the time being. If you find any regarding this module, contact us [here]("https://github.com/PredictiveEcology/CBM_defaults/issues").
 :::
 
 ### Authors
