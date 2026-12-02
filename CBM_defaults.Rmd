@@ -1,7 +1,7 @@
 ---
 title: "CBM_defaults"
 author: ""
-date: "May 1, 2026"
+date: "Last updated: `r Sys.Date()`"
 output:
   html_document:
     keep_md: yes
