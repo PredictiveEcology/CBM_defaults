@@ -10,6 +10,7 @@ editor_options:
 ---
 ```{r setup, include = FALSE}
 moduleName <- "CBM_defaults"
+options(knitr.kable.NA = '')
 ```
 # CBM_defaults
 
@@ -35,14 +36,18 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Inputs
 
-https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_exn
-
-| Name | Class | Description | Source |
-|------------------|------------------|-------------------|------------------|
-| Archive Index | SQL Database | SQLite database file for CFS_CBM3 default tables | [GitHub](https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_defaults_db) |
-| Disturbance Matrix Association | Data table | Default disturbance IDs | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_association.csv) |
-| Disturbance Matrix Value | Data table | Default disturbance data | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_value.csv) |
-| species.csv | Data table | Default species information | [GitHub](https://github.com/cat-cfs/libcbm_py/blob/main/libcbm/resources/cbm_exn/species.csv) |
+```{r inputs, echo = FALSE, eval = TRUE, message = FALSE, warning = FALSE}
+df_inputs <- SpaDES.core::moduleInputs(moduleName, "..")
+data.table::as.data.table(df_inputs)[, .(
+  Name        = objectName,
+  Class       = sapply(strsplit(objectClass, "\\|"), knitr::combine_words, and = " or "),
+  Description = desc,
+  Source      = sapply(sourceURL, function(x) ifelse(is.na(x), x, "link"))
+)] |>
+  knitr::kable(caption = "List of module input objects and their description.") |>
+  kableExtra::column_spec(4, link = df_inputs$sourceURL) |>
+  kableExtra::kable_styling(latex_options = "scale_down", full_width = TRUE)
+```
 
 
 ## Module functioning

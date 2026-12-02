@@ -31,14 +31,27 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Inputs
 
-https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_exn
-
-| Name | Class | Description | Source |
-|------------------|------------------|-------------------|------------------|
-| Archive Index | SQL Database | SQLite database file for CFS_CBM3 default tables | [GitHub](https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_defaults_db) |
-| Disturbance Matrix Association | Data table | Default disturbance IDs | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_association.csv) |
-| Disturbance Matrix Value | Data table | Default disturbance data | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_value.csv) |
-| species.csv | Data table | Default species information | [GitHub](https://github.com/cat-cfs/libcbm_py/blob/main/libcbm/resources/cbm_exn/species.csv) |
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module input objects and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Description </th>
+   <th style="text-align:left;"> Source </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> libcbm_resources </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to libcbm resources directory </td>
+   <td style="text-align:left;">
+<a href="https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources"> link </a>
+</td>
+  </tr>
+</tbody>
+</table>
 
 
 ## Module functioning
