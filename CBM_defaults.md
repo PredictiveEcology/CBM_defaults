@@ -1,7 +1,6 @@
 ---
 title: "CBM_defaults"
 subtitle: "v.1.0.0.9000"
-author: ""
 date: "Last updated: 2026-12-02"
 output:
   html_document:
@@ -15,6 +14,12 @@ editor_options:
 :::{.rmdimportant}
 This documentation isa  work in progress. Potential discrepancies and omissions may exist for the time being. If you find any regarding this module, contact us [here]("https://github.com/PredictiveEcology/CBM_defaults/issues").
 :::
+
+### Authors
+
+- Céline Boisvenue <celine.boisvenue@nrcan-rncan.gc.ca> [aut, cre]
+- Camille Giuliano <camsgiu@gmail.com> [ctb]
+- Susan Murray <murray.e.susan@gmail.com> [ctb]
 
 ## Overview
 
