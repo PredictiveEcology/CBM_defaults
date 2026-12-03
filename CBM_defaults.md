@@ -1,7 +1,7 @@
 ---
 title: "CBM_defaults"
-author: ""
-date: "May 1, 2026"
+subtitle: "v.1.0.0.9000"
+date: "Last updated: 2026-12-02"
 output:
   html_document:
     keep_md: yes
@@ -12,8 +12,14 @@ editor_options:
 # CBM_defaults
 
 :::{.rmdimportant}
-This documentation is work in progress. Potential discrepancies and omissions may exist for the time being. If you find any regarding this module, contact us [here]("https://github.com/PredictiveEcology/CBM_defaults/issues").
+This documentation is a work in progress. Potential discrepancies and omissions may exist for the time being. If you find any regarding this module, contact us [here]("https://github.com/PredictiveEcology/CBM_defaults/issues").
 :::
+
+### Authors
+
+- Céline Boisvenue <celine.boisvenue@nrcan-rncan.gc.ca> [aut, cre]
+- Camille Giuliano <camsgiu@gmail.com> [ctb]
+- Susan Murray <murray.e.susan@gmail.com> [ctb]
 
 ## Overview
 
@@ -25,15 +31,58 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Inputs
 
-https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_exn
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module input objects and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Description </th>
+   <th style="text-align:left;"> Source </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> libcbm_resources </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to libcbm resources directory </td>
+   <td style="text-align:left;">
+<a href="https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources"> link </a>
+</td>
+  </tr>
+</tbody>
+</table>
 
-| Name | Class | Description | Source |
-|------------------|------------------|-------------------|------------------|
-| Archive Index | SQL Database | SQLite database file for CFS_CBM3 default tables | [GitHub](https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_defaults_db) |
-| Disturbance Matrix Association | Data table | Default disturbance IDs | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_association.csv) |
-| Disturbance Matrix Value | Data table | Default disturbance data | [GitHub](https://raw.githubusercontent.com/cat-cfs/libcbm_py/main/libcbm/resources/cbm_exn/disturbance_matrix_value.csv) |
-| species.csv | Data table | Default species information | [GitHub](https://github.com/cat-cfs/libcbm_py/blob/main/libcbm/resources/cbm_exn/species.csv) |
+### Parameters
 
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module parameters and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Default </th>
+   <th style="text-align:left;"> Range </th>
+   <th style="text-align:left;"> Description </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> cbm_defaults_db_version </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> 1.2.9300.391 </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;"> DBM defaults SQLite database version </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> .useCache </td>
+   <td style="text-align:left;"> logical </td>
+   <td style="text-align:left;"> FALSE </td>
+   <td style="text-align:left;">  </td>
+   <td style="text-align:left;"> NA </td>
+  </tr>
+</tbody>
+</table>
 
 ## Module functioning
 
@@ -47,15 +96,48 @@ https://github.com/cat-cfs/libcbm_py/tree/main/libcbm/resources/cbm_exn
 
 ## Outputs
 
-| Name              | Class      | Description                          |
-|-------------------|------------|--------------------------------------|
-| disturbanceMatrix | Data table | Default disturbance data             |
-| cTransfers        | Data table | Default disturbance data             |
-| spinupSQL         | Data table | Parameters for [CBM_core](https://github.com/PredictiveEcology/CBM_core.git) spinup event |
-| pooldef           | Character  | Vector of pools                      |
-| CBMspecies        | Data table | Default species data             |
-| cbmAdmin          | Data table | Ecozone and spatial unit information for provincial boundaries |	
-
+<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<caption>List of module output objects and their description.</caption>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Name </th>
+   <th style="text-align:left;"> Class </th>
+   <th style="text-align:left;"> Description </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> cbm_defaults_db </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to CBM defaults SQLite database in the project outputs directory </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> cbm_exn_dir </td>
+   <td style="text-align:left;"> character </td>
+   <td style="text-align:left;"> Path to CBM-EXN parameters directory in the project outputs directory </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> CBMspecies </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Species table with names and associated species id </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> disturbanceMatrix </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Disturbance table with disturbance names associated with disturbance_matrix_id, disturbance_type_id </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> cTransfers </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Carbon transfer values table with associated disturbance names and IDs </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> spinupSQL </td>
+   <td style="text-align:left;"> data.table </td>
+   <td style="text-align:left;"> Table containing many necesary spinup parameters used in CBM_core </td>
+  </tr>
+</tbody>
+</table>
 
 ## Usage
 This module can run independently by running the global script below. Run independently, it provides transparent access to default parameters for all managed forests of Canada for [spadesCBM](https://github.com/PredictiveEcology/spadesCBM.git) simulations. 
