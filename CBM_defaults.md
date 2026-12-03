@@ -1,7 +1,7 @@
 ---
 title: "CBM_defaults"
 subtitle: "v.1.0.0.9000"
-date: "Last updated: 2026-12-02"
+date: "Last updated: 2026-12-03"
 output:
   html_document:
     keep_md: yes
@@ -31,7 +31,7 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Inputs
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>List of module input objects and their description.</caption>
  <thead>
   <tr>
@@ -55,7 +55,7 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ### Parameters
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>List of module parameters and their description.</caption>
  <thead>
   <tr>
@@ -96,7 +96,7 @@ This example uses default parameters that were created for use in CBM-CFS3 as de
 
 ## Outputs
 
-<table class="table" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
 <caption>List of module output objects and their description.</caption>
  <thead>
   <tr>
