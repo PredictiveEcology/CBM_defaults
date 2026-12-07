@@ -9,8 +9,7 @@ on:
 
 jobs:
   testthat-module:
-    #uses: PredictiveEcology/actions/.github/workflows/testthat-module.yaml@main
-    uses: PredictiveEcology/actions/.github/workflows/testthat-module.yaml@fix/testthat-module-windows-links
+    uses: PredictiveEcology/actions/.github/workflows/testthat-module.yaml@main
     with:
       module: CBM_defaults
       extra-config: >-
