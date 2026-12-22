@@ -18,7 +18,8 @@ defineModule(sim, list(
   parameters = bindrows(
     defineParameter("cbm_defaults_db_version", "character", "1.2.9300.391", NA, NA,
                     desc = "DBM defaults SQLite database version"),
-    defineParameter(".useCache", "logical", FALSE, NA, NA, NA)
+    defineParameter(".useCache", "logical", FALSE, NA, NA, "Cache module events"),
+    defineParameter(".studyAreaExpectsBuffer", "numeric", 0, 0, NA, "Study area buffer distance required to prevent edge effects")
   ),
   inputObjects = bindrows(
     expectsInput(
